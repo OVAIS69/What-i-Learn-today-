@@ -675,3 +675,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Optimized search in sorted arrays reducing O(N^2) brute-force to O(N) linear time.
 - **Key Takeaway:** Used widely for pair-sum problems, palindrome verification, and partition schemes like in QuickSort.
 
+### 📌 Min-Heap and Max-Heap (Priority Queue) (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-01 05:47:25 UTC`
+- **Overview:** Complete binary tree maintaining heap property for O(1) access to min/max and O(log N) insertion/deletion.
+- **Key Takeaway:** Fundamental for Dijkstra's shortest path algorithm, Huffman coding, and finding top K frequent elements.
+
