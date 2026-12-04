@@ -695,3 +695,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Two pointers traversing a linked list at different speeds (1x and 2x).
 - **Key Takeaway:** Guarantees O(N) time and O(1) space to detect cycles and locate the middle node or cycle entrance.
 
+### 📌 Sliding Window Pattern (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-04 19:43:23 UTC`
+- **Overview:** Maintains a subsegment of an array or string that expands and contracts based on conditions.
+- **Key Takeaway:** Ideal for finding maximum subarray sum of size K, longest substring without repeating characters, and minimum window substrings.
+
