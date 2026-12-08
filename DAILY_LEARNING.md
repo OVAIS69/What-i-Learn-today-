@@ -730,3 +730,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Level-order traversal using a FIFO queue to guarantee shortest path in unweighted graphs.
 - **Key Takeaway:** Time complexity is O(V + E). Perfect for maze routing, peer-to-peer network hops, and nearest-neighbor searches.
 
+### 📌 Sliding Window Pattern (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-08 19:31:53 UTC`
+- **Overview:** Maintains a subsegment of an array or string that expands and contracts based on conditions.
+- **Key Takeaway:** Ideal for finding maximum subarray sum of size K, longest substring without repeating characters, and minimum window substrings.
+
