@@ -740,3 +740,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** A distributed system can guarantee at most two out of Consistency, Availability, and Partition Tolerance.
 - **Key Takeaway:** Since network partitions are inevitable in real networks, modern distributed systems trade off between CP and AP models.
 
+### 📌 Git Stash & Worktrees (Git & Developer Tools)
+- **Timestamp:** `2026-12-10 08:17:49 UTC`
+- **Overview:** Context-switching techniques without dirtying working trees or losing uncommitted progress.
+- **Key Takeaway:** `git worktree` allows checking out multiple branches simultaneously in separate directories.
+
