@@ -760,3 +760,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Higher-order functions modifying behavior of wrapped functions without altering code.
 - **Key Takeaway:** Commonly used for logging, timing execution, authentication checks, and memoization with @functools.lru_cache.
 
+### 📌 Depth-First Search (DFS) & Backtracking (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-13 07:58:19 UTC`
+- **Overview:** Exhaustive exploration along branches before backtracking upon reaching invalid states.
+- **Key Takeaway:** Used in N-Queens, Sudoku solvers, subset generation, and finding connected components.
+
