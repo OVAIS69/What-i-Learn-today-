@@ -765,3 +765,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Exhaustive exploration along branches before backtracking upon reaching invalid states.
 - **Key Takeaway:** Used in N-Queens, Sudoku solvers, subset generation, and finding connected components.
 
+### 📌 Sliding Window Pattern (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-14 02:28:51 UTC`
+- **Overview:** Maintains a subsegment of an array or string that expands and contracts based on conditions.
+- **Key Takeaway:** Ideal for finding maximum subarray sum of size K, longest substring without repeating characters, and minimum window substrings.
+
