@@ -785,3 +785,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Specialized container datatypes: `defaultdict`, `Counter`, `deque`, and `namedtuple`.
 - **Key Takeaway:** `deque` provides O(1) appends and pops from both ends, significantly outperforming Python lists for queue operations.
 
+### 📌 Type Hinting & Static Typing with `typing` (Python Programming)
+- **Timestamp:** `2026-12-16 20:17:12 UTC`
+- **Overview:** Adding typing annotations (Optional, Union, Dict, Callable) for static code analysis.
+- **Key Takeaway:** Improves IDE autocompletion, self-documents codebase, and catches subtle type errors early with Mypy.
+
