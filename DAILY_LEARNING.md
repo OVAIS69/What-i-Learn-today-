@@ -790,3 +790,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Adding typing annotations (Optional, Union, Dict, Callable) for static code analysis.
 - **Key Takeaway:** Improves IDE autocompletion, self-documents codebase, and catches subtle type errors early with Mypy.
 
+### 📌 Dynamic Programming: Memoization vs Tabulation (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-17 09:51:28 UTC`
+- **Overview:** Top-down with recursion & cache vs bottom-up iterative table filling.
+- **Key Takeaway:** Eliminates redundant subproblems in overlapping structures, turning exponential O(2^N) complexity into polynomial O(N).
+
