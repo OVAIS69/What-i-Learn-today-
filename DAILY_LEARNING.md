@@ -795,3 +795,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Top-down with recursion & cache vs bottom-up iterative table filling.
 - **Key Takeaway:** Eliminates redundant subproblems in overlapping structures, turning exponential O(2^N) complexity into polynomial O(N).
 
+### 📌 `__slots__` Optimization in Python Classes (Python Programming)
+- **Timestamp:** `2026-12-17 17:13:23 UTC`
+- **Overview:** Explicit attribute declaration preventing dynamic `__dict__` creation.
+- **Key Takeaway:** Reduces RAM usage by up to 40-50% for instances when instantiating millions of lightweight data objects.
+
