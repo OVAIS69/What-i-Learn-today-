@@ -815,3 +815,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Accelerating search queries from full table scans O(N) to balanced tree traversals O(log N).
 - **Key Takeaway:** Composite indexes must adhere to the leftmost prefix rule to be effectively utilized by the query planner.
 
+### 📌 Binary Search Beyond Arrays (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-18 22:48:32 UTC`
+- **Overview:** Applying binary search on monotonic answer spaces (Binary Search on Answer).
+- **Key Takeaway:** Useful for optimization problems such as Koko Eating Bananas, Capacity to Ship Packages within D Days, and Painter's Partition.
+
