@@ -820,3 +820,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Applying binary search on monotonic answer spaces (Binary Search on Answer).
 - **Key Takeaway:** Useful for optimization problems such as Koko Eating Bananas, Capacity to Ship Packages within D Days, and Painter's Partition.
 
+### 📌 Binary Search Beyond Arrays (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-19 09:13:44 UTC`
+- **Overview:** Applying binary search on monotonic answer spaces (Binary Search on Answer).
+- **Key Takeaway:** Useful for optimization problems such as Koko Eating Bananas, Capacity to Ship Packages within D Days, and Painter's Partition.
+
