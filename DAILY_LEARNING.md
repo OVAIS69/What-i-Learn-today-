@@ -825,3 +825,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Applying binary search on monotonic answer spaces (Binary Search on Answer).
 - **Key Takeaway:** Useful for optimization problems such as Koko Eating Bananas, Capacity to Ship Packages within D Days, and Painter's Partition.
 
+### 📌 Context Managers & The `with` Statement (Python Programming)
+- **Timestamp:** `2026-12-19 15:54:21 UTC`
+- **Overview:** Automated setup and teardown for resource management implementing `__enter__` and `__exit__`.
+- **Key Takeaway:** Prevents file descriptor leaks, handles database connections safely, and simplifies thread locking.
+
