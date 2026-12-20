@@ -835,3 +835,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Exhaustive exploration along branches before backtracking upon reaching invalid states.
 - **Key Takeaway:** Used in N-Queens, Sudoku solvers, subset generation, and finding connected components.
 
+### 📌 Trie (Prefix Tree) (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-20 09:23:49 UTC`
+- **Overview:** Tree structure specialized in fast retrieval of string keys with common prefixes.
+- **Key Takeaway:** Enables O(L) prefix lookups and autocomplete suggestions where L is the length of the query string.
+
