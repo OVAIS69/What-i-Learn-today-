@@ -855,3 +855,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Context-switching techniques without dirtying working trees or losing uncommitted progress.
 - **Key Takeaway:** `git worktree` allows checking out multiple branches simultaneously in separate directories.
 
+### 📌 CAP Theorem in Distributed Systems (Backend & System Design)
+- **Timestamp:** `2026-12-21 20:14:53 UTC`
+- **Overview:** A distributed system can guarantee at most two out of Consistency, Availability, and Partition Tolerance.
+- **Key Takeaway:** Since network partitions are inevitable in real networks, modern distributed systems trade off between CP and AP models.
+
