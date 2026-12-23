@@ -875,3 +875,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Adding typing annotations (Optional, Union, Dict, Callable) for static code analysis.
 - **Key Takeaway:** Improves IDE autocompletion, self-documents codebase, and catches subtle type errors early with Mypy.
 
+### 📌 Binary Search Beyond Arrays (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-23 10:00:11 UTC`
+- **Overview:** Applying binary search on monotonic answer spaces (Binary Search on Answer).
+- **Key Takeaway:** Useful for optimization problems such as Koko Eating Bananas, Capacity to Ship Packages within D Days, and Painter's Partition.
+
