@@ -885,3 +885,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Explicit attribute declaration preventing dynamic `__dict__` creation.
 - **Key Takeaway:** Reduces RAM usage by up to 40-50% for instances when instantiating millions of lightweight data objects.
 
+### 📌 Context Managers & The `with` Statement (Python Programming)
+- **Timestamp:** `2026-12-23 23:43:52 UTC`
+- **Overview:** Automated setup and teardown for resource management implementing `__enter__` and `__exit__`.
+- **Key Takeaway:** Prevents file descriptor leaks, handles database connections safely, and simplifies thread locking.
+
