@@ -890,3 +890,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Automated setup and teardown for resource management implementing `__enter__` and `__exit__`.
 - **Key Takeaway:** Prevents file descriptor leaks, handles database connections safely, and simplifies thread locking.
 
+### 📌 REST API Best Practices & Idempotency (Backend & System Design)
+- **Timestamp:** `2026-12-24 10:24:07 UTC`
+- **Overview:** Designing predictable endpoints using proper HTTP verbs and idempotent methods (GET, PUT, DELETE).
+- **Key Takeaway:** Using idempotency keys in payment and order processing prevents double charges during network retries.
+
