@@ -900,3 +900,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Tree structure specialized in fast retrieval of string keys with common prefixes.
 - **Key Takeaway:** Enables O(L) prefix lookups and autocomplete suggestions where L is the length of the query string.
 
+### 📌 List Comprehensions & Generator Expressions (Python Programming)
+- **Timestamp:** `2026-12-24 23:27:42 UTC`
+- **Overview:** Memory-efficient data transformation in idiomatic Python.
+- **Key Takeaway:** Generators yield items lazily on demand, drastically reducing memory footprint when processing large datasets.
+
