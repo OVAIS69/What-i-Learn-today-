@@ -915,3 +915,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Explicit attribute declaration preventing dynamic `__dict__` creation.
 - **Key Takeaway:** Reduces RAM usage by up to 40-50% for instances when instantiating millions of lightweight data objects.
 
+### 📌 Sliding Window Pattern (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-25 23:26:22 UTC`
+- **Overview:** Maintains a subsegment of an array or string that expands and contracts based on conditions.
+- **Key Takeaway:** Ideal for finding maximum subarray sum of size K, longest substring without repeating characters, and minimum window substrings.
+
