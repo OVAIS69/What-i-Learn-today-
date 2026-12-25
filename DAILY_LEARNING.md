@@ -910,3 +910,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Tree structure specialized in fast retrieval of string keys with common prefixes.
 - **Key Takeaway:** Enables O(L) prefix lookups and autocomplete suggestions where L is the length of the query string.
 
+### 📌 `__slots__` Optimization in Python Classes (Python Programming)
+- **Timestamp:** `2026-12-25 17:46:19 UTC`
+- **Overview:** Explicit attribute declaration preventing dynamic `__dict__` creation.
+- **Key Takeaway:** Reduces RAM usage by up to 40-50% for instances when instantiating millions of lightweight data objects.
+
