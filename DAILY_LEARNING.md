@@ -930,3 +930,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Memory-efficient data transformation in idiomatic Python.
 - **Key Takeaway:** Generators yield items lazily on demand, drastically reducing memory footprint when processing large datasets.
 
+### 📌 Dynamic Programming: Memoization vs Tabulation (Data Structures & Algorithms)
+- **Timestamp:** `2026-12-26 22:47:37 UTC`
+- **Overview:** Top-down with recursion & cache vs bottom-up iterative table filling.
+- **Key Takeaway:** Eliminates redundant subproblems in overlapping structures, turning exponential O(2^N) complexity into polynomial O(N).
+
