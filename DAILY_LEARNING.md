@@ -935,3 +935,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Top-down with recursion & cache vs bottom-up iterative table filling.
 - **Key Takeaway:** Eliminates redundant subproblems in overlapping structures, turning exponential O(2^N) complexity into polynomial O(N).
 
+### 📌 Database Indexing & B-Trees (Backend & System Design)
+- **Timestamp:** `2026-12-27 10:17:09 UTC`
+- **Overview:** Accelerating search queries from full table scans O(N) to balanced tree traversals O(log N).
+- **Key Takeaway:** Composite indexes must adhere to the leftmost prefix rule to be effectively utilized by the query planner.
+
