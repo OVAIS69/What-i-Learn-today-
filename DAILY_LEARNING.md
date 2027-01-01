@@ -1010,3 +1010,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Stack that maintains elements strictly increasing or decreasing.
 - **Key Takeaway:** Solves Next Greater Element, Daily Temperatures, and Largest Rectangle in Histogram in linear O(N) time.
 
+### 📌 Redis Caching Strategies (Backend & System Design)
+- **Timestamp:** `2027-01-01 18:52:09 UTC`
+- **Overview:** Cache-Aside, Write-Through, and Write-Behind patterns for low-latency data access.
+- **Key Takeaway:** Setting sensible TTLs and eviction policies (LRU/LFU) prevents cache stampede and stale data propagation.
+
