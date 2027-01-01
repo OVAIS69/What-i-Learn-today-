@@ -1005,3 +1005,8 @@ Continuous tracking of daily programming insights, Data Structures & Algorithms 
 - **Overview:** Cache-Aside, Write-Through, and Write-Behind patterns for low-latency data access.
 - **Key Takeaway:** Setting sensible TTLs and eviction policies (LRU/LFU) prevents cache stampede and stale data propagation.
 
+### 📌 Monotonic Stack (Data Structures & Algorithms)
+- **Timestamp:** `2027-01-01 11:05:33 UTC`
+- **Overview:** Stack that maintains elements strictly increasing or decreasing.
+- **Key Takeaway:** Solves Next Greater Element, Daily Temperatures, and Largest Rectangle in Histogram in linear O(N) time.
+
